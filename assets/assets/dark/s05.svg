@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112"><defs>
+      <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A21517"/><stop offset="1" stop-color="#E5EE4E"/></linearGradient>
+      <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#F4F1EA" stroke-opacity=".055"/></pattern>
+    </defs>
+    <rect width="1200" height="100%" fill="#0A0A0A"/><rect width="1200" height="100%" fill="url(#grid)"/><text x="62" y="68" fill="#A21517" font-family="monospace" font-size="18" font-weight="400" >05</text><text x="112" y="70" fill="#F4F1EA" font-family="Arial,sans-serif" font-size="30" font-weight="700" >THE ROUTE</text><path d="M62 96H1138" stroke="#35312D"/><path d="M62 96H230" stroke="#A21517" stroke-width="3"/><text x="1138" y="68" fill="#A9A39A" font-family="monospace" font-size="11" font-weight="400" text-anchor="end">SUMIT / PROFILE SYSTEM</text></svg>
