@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title description">
+  <title id="title">Sumit Kumar Singh</title>
+  <desc id="description">Full-Stack Developer · AI and Backend Engineering</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0A0A0A" />
+      <stop offset="100%" stop-color="#A21517" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="48" fill="url(#background)" />
+  <text x="600" y="94" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" text-anchor="middle">Sumit Kumar Singh</text>
+  <text x="600" y="150" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="25" text-anchor="middle">Full-Stack Developer · AI &amp; Backend Engineering</text>
+</svg>
